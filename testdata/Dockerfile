@@ -1,4 +1,4 @@
-FROM rockylinux/rockylinux:10-ubi-init@sha256:c383797bb0219908988ea2ef03e9ba03428461a1f588c2ac9f084617ae61fe5a AS kdc
+FROM rockylinux/rockylinux:10-ubi-init@sha256:7585226abe87bbf54dbb3c9cc3753dc482c8655cc187a26f81c1eef0cd7bb37b AS kdc
 
 EXPOSE 8088
 EXPOSE 8464
